@@ -1,0 +1,16 @@
+# MATLAB / Simulink generated files
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.m~
+
+# Local working files
+.work/
+results/generated/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
