@@ -85,4 +85,4 @@ results = run_all_scenarios();
 
 ## Relevance
 
-This project demonstrates entry-level capability in model-based control logic, calibration-map organization, test-scenario design, result verification, and evidence-based technical documentation for automotive electronics testing and calibration roles.
+This project demonstrates hands-on capability in model-based control logic design, calibration-map organization, test-scenario design, result verification, and evidence-based technical documentation, targeting automotive electronics testing and calibration roles.
